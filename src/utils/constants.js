@@ -3,7 +3,7 @@ export const UserRoleEnum={
     PROJECT_ADMIN: "project_admin",
     MEMBER: "member"
 }
-
+//Uses Object.values(...) to extract just the values from UserRoleEnum into a plain JavaScript array:
 export const AvailableUserRole=Object.values(UserRoleEnum);
 
 export const TaskStatusEnum={
